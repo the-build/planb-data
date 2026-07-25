@@ -1,0 +1,9 @@
+{
+  "country": "JP",
+  "version": 1,
+  "updatedAt": "2026-07-26",
+  "products": {
+    "4902102072670": { "name": "い・ろ・は・す 天然水 555ml", "category": null, "brand": "コカ・コーラ" },
+    "4901005202078": { "name": "明治おいしい牛乳 900ml", "category": "유제품", "brand": "明治" }
+  }
+}

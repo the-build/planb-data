@@ -1,0 +1,13 @@
+{
+  "country": "KR",
+  "version": 1,
+  "updatedAt": "2026-07-26",
+  "products": {
+    "8801115114435": { "name": "서울우유 1L", "category": "유제품", "brand": "서울우유" },
+    "8801115211233": { "name": "매일우유 900ml", "category": "유제품", "brand": "매일유업" },
+    "8809200302244": { "name": "풀무원 국산콩두부", "category": "단백질", "brand": "풀무원" },
+    "8801007012345": { "name": "농심 신라면 5입", "category": null, "brand": "농심" },
+    "8801056010025": { "name": "코카콜라 500ml", "category": null, "brand": "코카콜라" },
+    "8801043035873": { "name": "오뚜기 진라면 매운맛", "category": null, "brand": "오뚜기" }
+  }
+}

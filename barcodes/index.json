@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "updatedAt": "2026-07-26",
+  "countries": {
+    "KR": { "version": 1, "path": "barcodes/kr.json", "count": 6, "prefixes": ["880"] },
+    "JP": { "version": 1, "path": "barcodes/jp.json", "count": 2, "prefixes": ["45", "49"] }
+  }
+}
