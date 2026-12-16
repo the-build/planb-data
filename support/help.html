@@ -3,32 +3,48 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>도움말 및 지원 — PlanB</title>
+<title>도움말 — Peak Out</title>
 <style>
   *{box-sizing:border-box;margin:0;padding:0}
   body{font-family:-apple-system,'Segoe UI',Roboto,'Noto Sans KR',sans-serif;background:#FAFAF7;color:#0F1115;line-height:1.7;-webkit-font-smoothing:antialiased}
   .wrap{max-width:640px;margin:0 auto;padding:24px 20px 48px}
   h1{font-size:22px;margin-bottom:4px}
   .sub{font-size:13px;color:#9098A1;margin-bottom:24px}
+  .lang{float:right;font-size:13px;margin-top:6px}
   h2{font-size:16px;margin:28px 0 8px;color:#0F1115}
-  p,li{font-size:14px;color:#5C6370}
+  p,li,td,th{font-size:14px;color:#5C6370}
   ul{padding-left:18px}
   .card{background:#fff;border:1px solid #ECECE7;border-radius:14px;padding:16px;margin-top:8px}
   .mint{color:#0FA89B;font-weight:600}
   a{color:#0FA89B}
+  table{width:100%;border-collapse:collapse}
+  th,td{border-bottom:1px solid #ECECE7;padding:6px 4px;text-align:left;font-size:13px}
+  th{color:#0F1115;font-weight:600}
+  tr:last-child td{border-bottom:0}
 </style>
 </head>
 <body>
 <div class="wrap">
-  <h1>도움말 및 지원</h1>
-  <div class="sub">PlanB 식자재 관리 앱 사용 안내</div>
+  <a class="lang" href="help.en.html">English</a>
+  <h1>도움말</h1>
+  <div class="sub">Peak Out 사용 안내</div>
 
   <h2>🧊 냉장고와 식자재 등록</h2>
   <div class="card">
     <ul>
-      <li><span class="mint">식자재 탭 → 냉장고 추가</span>에서 냉장고를 만들고 종류(냉장/냉동/김치 등)를 고르세요.</li>
-      <li>식자재는 직접 입력하거나, <span class="mint">바코드·영수증·사진 촬영</span>으로 자동 인식할 수 있어요.</li>
-      <li>유통기한을 입력하면 임박 알림을 받아요. 카테고리를 고르면 자동 추정도 해줘요.</li>
+      <li><span class="mint">냉장고 탭</span>에서 냉장고를 추가하고 종류(냉장·냉동·김치 등)를 고르세요.</li>
+      <li>식자재는 직접 입력하거나 <span class="mint">바코드·영수증·사진 촬영</span>으로 인식해 등록할 수 있어요.</li>
+      <li>유통기한을 입력하면 기한이 다가올 때 알림을 받아요. 카테고리를 고르면 기한을 추정해 채워 줘요.</li>
+    </ul>
+  </div>
+
+  <h2>🔔 알림</h2>
+  <div class="card">
+    <ul>
+      <li>알림은 <span class="mint">내정보 → 설정 → 알림</span>에서 켜고 끌 수 있어요.</li>
+      <li>유통기한 알림은 기한이 3일 이내인 식자재를 매일 오전 9시에 알려요. 식자재마다 따로 받거나 하나로 모아 받을 수 있어요.</li>
+      <li>아침·점심·저녁 식사 시간을 정해 두면 그 전에 알림을 받아요.</li>
+      <li>알림이 오지 않으면 휴대폰 설정에서 Peak Out 의 알림 권한이 켜져 있는지 확인해 주세요.</li>
     </ul>
   </div>
 
@@ -36,24 +52,70 @@
   <div class="card">
     <ul>
       <li>삼성·LG 스마트 냉장고를 <span class="mint">Matter 설정 코드</span>(숫자 11자리) 또는 QR 촬영으로 연결할 수 있어요.</li>
-      <li>연결하면 칸별 온도와 문 열림 상태를 앱에서 확인하고, 문이 안 닫히면 알림을 받아요.</li>
-      <li>진입 위치: 냉장고 추가 화면의 "스마트 냉장고 연동" 또는 마이플랜비 → 설정 → 연결된 기기.</li>
+      <li>연결하면 칸별 온도와 문 열림 상태를 앱에서 확인하고, 문이 오래 열려 있으면 알림을 받아요.</li>
+      <li>냉장고를 추가하는 화면의 "스마트 냉장고 연동"에서 시작하세요.</li>
     </ul>
   </div>
 
-  <h2>👨‍👩‍👧‍👦 가족 공유</h2>
+  <h2>👨‍👩‍👧‍👦 가족·팀·커뮤니티</h2>
   <div class="card">
     <ul>
-      <li>공유 탭에서 이메일·초대 링크로 가족을 초대하세요.</li>
-      <li>냉장고를 가족과 공유하면 구성원이 안의 식자재를 함께 볼 수 있어요.</li>
-      <li>채팅에서 ＋ 버튼으로 냉장고/식자재를 바로 공유할 수 있어요.</li>
+      <li><span class="mint">공유 탭</span>에서 이메일이나 초대 링크로 가족을 초대하세요. 가족 공유는 Premium 멤버십에서 쓸 수 있어요.</li>
+      <li>냉장고를 가족과 공유하면 구성원이 안의 식자재를 함께 볼 수 있어요. 채팅의 ＋ 버튼으로 냉장고·식자재를 바로 공유할 수도 있어요.</li>
+      <li>기업 계정은 팀을 만들어 구성원을 초대하고 재고를 함께 볼 수 있어요.</li>
+      <li>커뮤니티에서는 다른 사용자와 글을 나눌 수 있어요.</li>
+      <li>공유 탭 오른쪽 위 ⋮ → "공유 탭 첫 화면"에서 커뮤니티·가족·팀 중 먼저 볼 화면을 고를 수 있어요. 이 설정은 기기마다 따로예요.</li>
+    </ul>
+  </div>
+
+  <h2>💳 멤버십</h2>
+  <div class="card">
+    <table>
+      <tr><th></th><th>무료 체험</th><th>Standard</th><th>Premium</th></tr>
+      <tr><td>요금</td><td>0원</td><td>월 4,400원</td><td>월 5,500원 · 연 55,000원</td></tr>
+      <tr><td>냉장고</td><td>1대</td><td>3대</td><td>10대</td></tr>
+      <tr><td>식자재</td><td>냉장고당 10개</td><td>제한 없음</td><td>제한 없음</td></tr>
+      <tr><td>가족 공유</td><td>—</td><td>—</td><td>가능</td></tr>
+    </table>
+    <ul style="margin-top:10px">
+      <li>가입하면 무료 체험이 시작돼요. 체험이 끝나면 등록한 내용은 계속 볼 수 있지만 새로 추가하려면 멤버십이 필요해요.</li>
+      <li><span class="mint">내정보 → 프로필 → 멤버십 관리</span>에서 멤버십을 시작하거나 바꾸고, 구독을 취소할 수 있어요. 결제는 App Store·Google Play 로 이뤄져요.</li>
+      <li>App Store 로 결제했다면 구독 해지는 App Store 의 구독 관리에서 해 주세요.</li>
+      <li>기기를 바꿨거나 앱을 다시 설치했다면 멤버십 관리의 <span class="mint">구매 복원</span>을 눌러 주세요.</li>
+      <li>요금과 한도는 바뀔 수 있어요. 정확한 내용은 앱의 멤버십 관리 화면을 기준으로 해요.</li>
+    </ul>
+  </div>
+
+  <h2>🏪 자주 가는 매장</h2>
+  <div class="card">
+    <ul>
+      <li><span class="mint">내정보 → 설정</span>의 자주 가는 매장에서 장 보는 매장을 등록하고 관리할 수 있어요.</li>
+    </ul>
+  </div>
+
+  <h2>📱 위젯과 워치</h2>
+  <div class="card">
+    <ul>
+      <li>휴대폰 홈 화면에 Peak Out 위젯을 추가하면 앱을 열지 않고도 식자재를 확인할 수 있어요.</li>
+      <li>Apple Watch·Wear OS 워치 앱에서도 식자재를 확인할 수 있어요.</li>
+    </ul>
+  </div>
+
+  <h2>🔐 계정</h2>
+  <div class="card">
+    <ul>
+      <li>로그인하면 6자리 간편 비밀번호를 정해 다음부터 빠르게 들어올 수 있어요. 간편 비밀번호를 다시 정하려면 로그아웃한 뒤 다시 로그인하세요.</li>
+      <li>앱 언어는 <span class="mint">내정보 → 설정 → 언어</span>에서 바꿀 수 있어요(한국어·English·日本語·Italiano·Español).</li>
+      <li><span class="mint">내정보 → 설정</span> 맨 아래의 회원 탈퇴로 계정을 삭제할 수 있어요. 탈퇴 후 7일 안에 다시 로그인하면 탈퇴를 철회할 수 있고, 그 뒤에는 데이터가 삭제돼요.</li>
+      <li>탈퇴해도 스토어 구독은 자동으로 해지되지 않아요. App Store·Google Play 에서 직접 해지해 주세요.</li>
     </ul>
   </div>
 
   <h2>✉️ 문의</h2>
   <div class="card">
-    <p>이용 중 불편한 점이나 제안이 있으면 언제든지 알려주세요.</p>
-    <p style="margin-top:6px">이메일: <a href="mailto:hahn079@gmail.com">hahn079@gmail.com</a></p>
+    <p>이용 중 불편한 점이나 제안이 있으면 언제든지 알려 주세요.</p>
+    <p style="margin-top:6px">앱의 자주 묻는 질문 화면 오른쪽 위 <span class="mint">문의하기</span>로 보내면 답변을 앱 알림으로 받아요.</p>
+    <p style="margin-top:6px">이메일: <a href="mailto:support@hiloam.com">support@hiloam.com</a></p>
   </div>
 </div>
 </body>
