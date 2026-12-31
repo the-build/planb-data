@@ -3,58 +3,160 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>도움말 및 지원 — PlanB</title>
+<title>도움말 — Peak Out</title>
 <style>
+  :root{color-scheme:light}
   *{box-sizing:border-box;margin:0;padding:0}
-  body{font-family:-apple-system,'Segoe UI',Roboto,'Noto Sans KR',sans-serif;background:#FAFAF7;color:#0F1115;line-height:1.7;-webkit-font-smoothing:antialiased}
-  .wrap{max-width:640px;margin:0 auto;padding:24px 20px 48px}
-  h1{font-size:22px;margin-bottom:4px}
-  .sub{font-size:13px;color:#9098A1;margin-bottom:24px}
-  h2{font-size:16px;margin:28px 0 8px;color:#0F1115}
-  p,li{font-size:14px;color:#5C6370}
-  ul{padding-left:18px}
-  .card{background:#fff;border:1px solid #ECECE7;border-radius:14px;padding:16px;margin-top:8px}
-  .mint{color:#0FA89B;font-weight:600}
-  a{color:#0FA89B}
+  html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+  body{font-family:-apple-system,'Segoe UI',Roboto,'Noto Sans KR',sans-serif;background:#F5F7F6;color:#23261A;font-size:1rem;line-height:1.65;overflow-wrap:anywhere}
+  :lang(ko){word-break:keep-all}
+  .wrap{max-width:640px;margin:0 auto;padding:16px 20px 48px}
+  .lang{text-align:right}
+  .lang a{display:inline-block;padding:10px 0;font-size:.9375rem}
+  h1{font-size:1.5rem;line-height:1.35}
+  .sub{color:#5C5F4E;margin:4px 0 24px}
+  h2{font-size:1.125rem;line-height:1.4;margin:28px 0 8px}
+  .card,details{background:#fff;border:1px solid #DEDECB;border-radius:16px;padding:16px}
+  .card ul{padding-left:20px}
+  .card li+li,.card p+p{margin-top:8px}
+  .card table+ul{margin-top:14px}
+  strong{color:#557310;font-weight:700}
+  a{color:#557310;text-underline-offset:3px}
+  a:focus-visible,summary:focus-visible{outline:3px solid #557310;outline-offset:3px;border-radius:6px}
+  table{width:100%;border-collapse:collapse;font-size:.9375rem;line-height:1.45}
+  caption{text-align:left;font-weight:700;padding-bottom:6px}
+  th,td{border-bottom:1px solid #DEDECB;padding:9px 6px 9px 0;text-align:left;vertical-align:top}
+  tr:last-child>*{border-bottom:0}
+  details{padding:0 16px;margin-bottom:10px}
+  summary{padding:14px 0;font-weight:700;cursor:pointer}
+  summary h2{display:inline;font-size:1rem;margin:0}
+  details p{padding-bottom:16px;color:#5C5F4E}
 </style>
 </head>
 <body>
 <div class="wrap">
-  <h1>도움말 및 지원</h1>
-  <div class="sub">PlanB 식자재 관리 앱 사용 안내</div>
+  <nav class="lang" aria-label="언어"><a href="help.en.html" lang="en" hreflang="en">English</a></nav>
+  <main>
+  <h1>도움말</h1>
+  <p class="sub">Peak Out 사용 안내</p>
 
-  <h2>🧊 냉장고와 식자재 등록</h2>
+  <h2>홈</h2>
   <div class="card">
     <ul>
-      <li><span class="mint">식자재 탭 → 냉장고 추가</span>에서 냉장고를 만들고 종류(냉장/냉동/김치 등)를 고르세요.</li>
-      <li>식자재는 직접 입력하거나, <span class="mint">바코드·영수증·사진 촬영</span>으로 자동 인식할 수 있어요.</li>
-      <li>유통기한을 입력하면 임박 알림을 받아요. 카테고리를 고르면 자동 추정도 해줘요.</li>
+      <li><strong>신선도</strong>에서 신선한 식자재, 임박한 식자재, 기한이 지난 식자재가 몇 개인지 볼 수 있어요. 누르면 그 목록이 열려요.</li>
+      <li>아래쪽 <strong>식자재 추가</strong> 버튼으로 바로 등록하고, 오른쪽 위 종을 누르면 알림을 모아 볼 수 있어요.</li>
+      <li>구매금액을 넣으면 <strong>냉장고별 금액</strong>을 보여줘요. 기록이 두 달 이상 쌓이면 <strong>월별 소비</strong>도 볼 수 있어요.</li>
     </ul>
   </div>
 
-  <h2>📡 스마트 냉장고 연동</h2>
+  <h2>식자재 추가</h2>
   <div class="card">
     <ul>
-      <li>삼성·LG 스마트 냉장고를 <span class="mint">Matter 설정 코드</span>(숫자 11자리) 또는 QR 촬영으로 연결할 수 있어요.</li>
-      <li>연결하면 칸별 온도와 문 열림 상태를 앱에서 확인하고, 문이 안 닫히면 알림을 받아요.</li>
-      <li>진입 위치: 냉장고 추가 화면의 "스마트 냉장고 연동" 또는 마이플랜비 → 설정 → 연결된 기기.</li>
+      <li><strong>사진으로 인식</strong>, <strong>바코드</strong>, <strong>영수증</strong>으로 찍거나 <strong>앨범</strong>에서 사진을 골라요. 인식이 안 되면 이름을 직접 입력해요.</li>
+      <li>이름과 카테고리에 맞춰 유통기한을 제안해요. 포장에 적힌 날짜와 다르면 직접 바꿔 주세요.</li>
     </ul>
   </div>
 
-  <h2>👨‍👩‍👧‍👦 가족 공유</h2>
+  <h2>레시피 제안</h2>
   <div class="card">
     <ul>
-      <li>공유 탭에서 이메일·초대 링크로 가족을 초대하세요.</li>
+      <li>홈의 <strong>레시피 제안</strong>에서 지금 있는 식자재로 만들 수 있는 요리를 볼 수 있어요. 임박한 재료를 쓰는 요리도 표시해요.</li>
+      <li>홈의 <strong>먹고 싶은 메뉴</strong>에서 메뉴 이름을 입력하면 가진 재료와 부족한 재료를 알려줘요.</li>
+    </ul>
+  </div>
+
+  <h2>인사이트</h2>
+  <div class="card">
+    <ul>
+      <li><strong>지출</strong> 탭에서 주간, 월간, 연간이나 원하는 기간을 골라 지출과 폐기율을 확인해요.</li>
+      <li><strong>품목</strong> 탭에서 냉장고별 품목과 자주 먹은 종류, 자주 버린 종류를 볼 수 있어요.</li>
+      <li><strong>추천</strong> 탭에서 임박한 품목과 다시 살 때가 된 품목을, <strong>가족</strong> 탭에서 구성원별 보유 현황을 봐요.</li>
+    </ul>
+  </div>
+
+  <h2>냉장고</h2>
+  <div class="card">
+    <ul>
+      <li>위쪽 냉장고 이름을 누르면 그 냉장고만 보여요. 만료, 임박, 정상으로도 나눠 볼 수 있어요.</li>
+      <li>식자재를 누르면 수정, 공유, <strong>정리</strong>를 할 수 있어요. 왼쪽으로 밀어도 정리할 수 있어요.</li>
+      <li>냉장고 이름 줄 끝의 <strong>냉장고 관리</strong> 버튼에서 냉장고를 추가하고 이름과 칸 구성을 바꿔요.</li>
+    </ul>
+  </div>
+
+  <h2>공유</h2>
+  <div class="card">
+    <ul>
+      <li><strong>가족</strong> 탭 오른쪽 위 <strong>구성원 초대</strong> 버튼에서 초대 링크를 만들거나 받은 링크로 참여해요. 가족 공유는 Premium 기능이에요.</li>
       <li>냉장고를 가족과 공유하면 구성원이 안의 식자재를 함께 볼 수 있어요.</li>
-      <li>채팅에서 ＋ 버튼으로 냉장고/식자재를 바로 공유할 수 있어요.</li>
+      <li>채팅에서 냉장고와 식자재를 공유하고 구매, 요리, 먼저 먹기, 정리를 부탁할 수 있어요.</li>
+      <li>회사에서 함께 쓰려면 <strong>내정보 → 설정 → 팀 만들기</strong>에서 팀을 만들어요. 먼저 사업자 확인이 필요해요.</li>
+      <li>공유에 <strong>커뮤니티</strong> 탭이 보이면, 임박한 식자재로 만든 한 끼를 인증하고 응원과 댓글을 주고받을 수 있어요.</li>
+      <li>공유를 열 때 먼저 볼 화면은 <strong>내정보 → 설정 → 공유 탭 첫 화면</strong>에서 골라요. 공유 오른쪽 위 더 보기(⋮) 메뉴에서도 바꿀 수 있어요.</li>
     </ul>
   </div>
 
-  <h2>✉️ 문의</h2>
+  <h2>내정보</h2>
   <div class="card">
-    <p>이용 중 불편한 점이나 제안이 있으면 언제든지 알려주세요.</p>
-    <p style="margin-top:6px">이메일: <a href="mailto:hahn079@gmail.com">hahn079@gmail.com</a></p>
+    <ul>
+      <li><strong>프로필</strong> 탭에서 이름을 고치고 멤버십과 결제 이력을 확인해요.</li>
+      <li><strong>초대</strong> 탭에서 받은 초대를 수락하거나 거절하고, 보낸 초대도 확인해요.</li>
+      <li><strong>설정</strong> 탭에서 알림, 언어, 글자 크기, 글자 굵기, 유통기한 임박 기준을 바꿔요.</li>
+      <li><strong>설정 → 자주 가는 매장</strong>에 매장과 휴무일을 등록하면 쉬는 날과 그 전날 홈에 표시해요.</li>
+    </ul>
   </div>
+
+  <h2>알림</h2>
+  <div class="card">
+    <ul>
+      <li><strong>내정보 → 설정 → 알림 설정</strong>에서 켜고 꺼요.</li>
+      <li><strong>유통기한 알림</strong>은 기한이 3일 안으로 다가온 식자재를 오전 9시에 알려요. 식자재마다 따로 받거나 하나로 모아 받을 수 있어요.</li>
+      <li><strong>식사 시간 설정</strong>에서 아침, 점심, 저녁 시간을 정하면 그 전에 알려요.</li>
+      <li><strong>유통기한 임박 기준</strong>은 화면에 임박으로 표시하는 날짜 기준이에요. 바꿔도 알림이 오는 때는 달라지지 않아요.</li>
+    </ul>
+  </div>
+
+  <h2>멤버십</h2>
+  <div class="card">
+    <table>
+      <caption>멤버십별 사용 한도</caption>
+      <thead><tr><td></td><th scope="col">무료 체험</th><th scope="col">Standard</th><th scope="col">Premium</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">냉장고</th><td>1대</td><td>3대</td><td>10대</td></tr>
+        <tr><th scope="row">식자재</th><td>냉장고당 10개</td><td>무제한</td><td>무제한</td></tr>
+        <tr><th scope="row">가족 공유</th><td>불가</td><td>불가</td><td>가능</td></tr>
+      </tbody>
+    </table>
+    <ul>
+      <li>가입하면 무료 체험이 시작돼요. 체험이 끝나도 등록한 내용은 볼 수 있지만, 새로 추가하려면 멤버십이 필요해요.</li>
+      <li><strong>내정보 → 프로필 → 멤버십 관리</strong>에서 요금을 확인하고 멤버십을 시작하거나 바꾸고 취소해요.</li>
+      <li>한도와 요금은 바뀔 수 있어요. 멤버십 관리 화면에 나오는 내용이 가장 정확해요.</li>
+    </ul>
+  </div>
+
+  <h2>위젯과 Apple Watch</h2>
+  <div class="card">
+    <ul>
+      <li>휴대폰 홈 화면에 Peak Out 위젯을 추가하면 앱을 열지 않고도 임박한 식자재를 볼 수 있어요.</li>
+      <li>iPhone과 연결된 Apple Watch에서도 임박한 식자재를 확인할 수 있어요.</li>
+    </ul>
+  </div>
+
+  <h2>계정</h2>
+  <div class="card">
+    <ul>
+      <li>간편 비밀번호 6자리를 정해 두면 로그인이 풀렸을 때 빠르게 다시 들어올 수 있어요. 설정한 기기에서만 쓰여요.</li>
+      <li>앱 언어는 <strong>내정보 → 설정 → 언어</strong>에서 바꿔요.</li>
+      <li><strong>내정보 → 설정 → 회원 탈퇴</strong>에서 탈퇴할 수 있어요. 7일 안에 다시 로그인하면 철회할 수 있어요.</li>
+      <li>탈퇴해도 스토어 구독은 자동으로 해지되지 않아요. App Store나 Google Play에서 직접 해지해 주세요.</li>
+    </ul>
+  </div>
+
+  <h2>문의</h2>
+  <div class="card">
+    <p><strong>내정보 → 설정 → 문의하기</strong>에서 보내 주세요. 답변이 오면 알림으로 알려드려요.</p>
+    <p>이메일: <a href="mailto:support@hiloam.com">support@hiloam.com</a></p>
+  </div>
+  </main>
 </div>
 </body>
 </html>
